@@ -1,0 +1,3 @@
+O **ThingSafe** é um dispositivo IoT de segurança, é um equipamento projetado para aumentar a segurança em ambientes e máquinas industriais para evitar acidentes de trabalho. 
+
+O dispositivo é instalado no ambiente ou na máquina para o monitoramento constante, em busca de possíveis riscos para os operadores. Em caso de detecção de riscos, o dispositivo envia alertas em tempo real para uma plataforma de monitoramento, alertando a equipe responsável para tomar medidas imediatas.
