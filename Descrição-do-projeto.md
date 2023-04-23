@@ -9,6 +9,7 @@ Acidentes de trabalho em ambientes industriais.
 ### Solução:
 Em caso de detecção de riscos, o dispositivo envia alertas em tempo real para uma plataforma de monitoramento, alertando a equipe responsável para tomar medidas imediatas. Além disso, o dispositivo IoT de segurança também é capaz de disparar alertas sonoros, garantindo a segurança dos operadores. Essa tecnologia é essencial para prevenir acidentes de trabalho em ambientes industriais e melhorar as condições de trabalho para os colaboradores
 
+
 ### Funcionalidades:
 
 > Plataforma: 
@@ -36,3 +37,47 @@ Em caso de detecção de riscos, o dispositivo envia alertas em tempo real para 
 - Back-End: Framework Laravel.
 - Linguagem de programação: PHP.
 - Banco de dados: MySQL.
+
+
+# Estrutura inicial do projeto em Laravel
+> Tree Lista nível 1
+
+.
+
+├── app
+
+├── artisan
+
+├── bootstrap
+
+├── composer.json
+
+├── composer.lock
+
+├── config
+
+├── database
+
+├── LICENSE
+
+├── package.json
+
+├── phpunit.xml
+
+├── public
+
+├── README.md
+
+├── resources
+
+├── routes
+
+├── server.php
+
+├── storage
+
+├── tests
+
+├── vendor
+
+└── webpack.mix.js
