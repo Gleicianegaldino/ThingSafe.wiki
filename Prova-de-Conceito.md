@@ -1,2 +1,2 @@
 A prova de conceito foi usada no início do processo de desenvolvimento do software, para nos ajudar a entender melhor os requisitos do projeto e as restrições técnicas que podem estar envolvidas.
-Essa foi a maneira de testar se a ideia poderá ser transformada em um software funcional, e para isso foi desenvolvida uma demonstração limitada do funcionamento do sistema, com intuito de validar a viabilidade técnica da ideia e conceito.
+Essa foi a maneira de testar se a ideia poderá ser transformada em um software funcional, e para isso foi desenvolvida uma demonstração limitada de um simulador de comunicação IOT, com intuito de validar a viabilidade técnica da ideia e conceito.
